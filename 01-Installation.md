@@ -1,3 +1,4 @@
+<a name="installation"></a>
 Install the package using composer:
 
 ```bash
