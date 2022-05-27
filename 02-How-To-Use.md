@@ -1,8 +1,8 @@
-## Download Postman API
+# Download Postman API
 
 Download the Postman API Collection [here](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/JSCustom/laravel-user-management/blob/master/src/assets/postman/Laravel_User_Management.postman_collection.json).
 
-## User Management
+# User Management
 
 **Features**
 
@@ -20,7 +20,7 @@ JSCustom\LaravelUserManagement\Models\UserAddress
 JSCustom\LaravelUserManagement\Models\UserProfile
 ```
 
-### Create User API
+## Create User API
 
 **Controller**
 
@@ -111,7 +111,7 @@ POST
 }
 ```
 
-### Update User API
+## Update User API
 
 **Controller**
 
@@ -203,7 +203,7 @@ POST
 }
 ```
 
-### View User API
+## View User API
 
 **Controller**
 
@@ -281,7 +281,7 @@ GET
 }
 ```
 
-### User List API
+## User List API
 
 **Controller**
 
@@ -416,7 +416,7 @@ GET
 }
 ```
 
-### Delete User API
+## Delete User API
 
 **Controller**
 
@@ -454,7 +454,7 @@ DELETE
 }
 ```
 
-## User Role Management
+# User Role Management
 
 **Features**
 
@@ -470,7 +470,7 @@ DELETE
 JSCustom\LaravelUserManagement\Models\UserRole
 ```
 
-### Create User Role API
+## Create User Role API
 
 **Controller**
 
@@ -526,7 +526,7 @@ POST
 }
 ```
 
-### Update User Role API
+## Update User Role API
 
 **Controller**
 
@@ -582,7 +582,7 @@ POST
 }
 ```
 
-### View User Role API
+## View User Role API
 
 **Controller**
 
@@ -629,7 +629,7 @@ GET
 }
 ```
 
-### User Role List API
+## User Role List API
 
 **Controller**
 
@@ -726,7 +726,7 @@ GET
 }
 ```
 
-### Delete User Role API
+## Delete User Role API
 
 **Controller**
 
