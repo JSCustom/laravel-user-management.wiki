@@ -1,3 +1,4 @@
+## Table of Contents
 [Getting Started](#getting-started)<br>
 [Compatible Packages](#compatible-packages)<br>
 [Installation](#installation)<br>
